@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Космічний сайт</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: radial-gradient(circle at top, #0b0f2a, #000);
+      color: white;
+      text-align: center;
+    }
+
+    header {
+      padding: 40px;
+      font-size: 32px;
+      font-weight: bold;
+    }
+
+    .container {
+      padding: 20px;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.08);
+      padding: 20px;
+      margin: 20px auto;
+      width: 70%;
+      border-radius: 15px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.5);
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+      background: rgba(255, 255, 255, 0.15);
+    }
+
+    button {
+      padding: 12px 20px;
+      border: none;
+      border-radius: 10px;
+      background: #6c5ce7;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+      margin-top: 15px;
+    }
+
+    button:hover {
+      background: #a29bfe;
+    }
+
+    footer {
+      margin-top: 40px;
+      padding: 20px;
+      opacity: 0.7;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>🚀 Космічний Сайт</header>
+
+  <div class="container">
+
+    <div class="card">
+      <h2>🌍 Земля</h2>
+      <p>Наша планета — єдина відома, де існує життя.</p>
+    </div>
+
+    <div class="card">
+      <h2>🌕 Місяць</h2>
+      <p>Природний супутник Землі, який впливає на припливи.</p>
+    </div>
+
+    <div class="card">
+      <h2>⭐ Інші галактики</h2>
+      <p>У Всесвіті мільярди галактик, і кожна унікальна.</p>
+
+      <button onclick="showMessage()">Натисни мене</button>
+      <p id="msg"></p>
+    </div>
+
+  </div>
+
+  <footer>© 2026 Космічний сайт</footer>
+
+  <script>
+    function showMessage() {
+      document.getElementById("msg").innerHTML =
+        "✨ Всесвіт безмежний і загадковий!";
+    }
+  </script>
+
+</body>
+</html>
